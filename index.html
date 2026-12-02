@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Rafael Franco | Implantodontista em Descalvado/SP</title>
+<meta name="description" content="Odontologia Franco em Descalvado/SP. Implantes, próteses, estética do sorriso, canal e clínica geral com o Dr. Rafael Franco. Atendimento particular e agendamento pelo WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --deep:#0D2B3E;
+    --deep-2:#0A2233;
+    --steel:#17486B;
+    --ice:#EAF2F7;
+    --paper:#F8FBFC;
+    --teal:#0FA3B1;
+    --teal-dark:#0B7E89;
+    --ink:#1C2B36;
+    --muted:#5A6D7A;
+    --line:#D8E4EC;
+    --white:#FFFFFF;
+    --radius:20px;
+    --shadow:0 24px 48px rgba(13,43,62,.14);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Manrope',sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+  h1,h2,h3,.serif{font-family:'Bitter',serif}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-dark)}
+  .eyebrow::before{content:"";width:34px;height:2px;background:var(--teal);border-radius:2px}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--teal);color:#fff;font-weight:800;font-size:1rem;padding:16px 28px;border-radius:999px;transition:.25s;box-shadow:0 12px 24px rgba(15,163,177,.32)}
+  .btn:hover{background:var(--teal-dark);transform:translateY(-2px)}
+  .btn svg{width:21px;height:21px;fill:#fff;flex:none}
+  .btn.ghost{background:transparent;color:var(--deep);border:2px solid var(--line);box-shadow:none}
+  .btn.ghost:hover{border-color:var(--teal);color:var(--teal-dark)}
+  section{padding:96px 0}
+  .sec-head{max-width:680px;margin-bottom:52px}
+  .sec-head h2{font-size:2.35rem;line-height:1.18;color:var(--deep);margin:14px 0 14px;font-weight:700}
+  .sec-head h2 em{font-style:italic;color:var(--teal-dark)}
+  .sec-head p{color:var(--muted);font-size:1.06rem}
+  header{position:sticky;top:0;z-index:50;background:rgba(248,251,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:13px}
+  .brand .mono{width:46px;height:46px;border-radius:13px;background:var(--deep);color:var(--ice);display:flex;align-items:center;justify-content:center;font-family:'Bitter',serif;font-weight:700;font-size:1.05rem;letter-spacing:.02em}
+  .brand .bname{line-height:1.15}
+  .brand .bname strong{display:block;font-family:'Bitter',serif;font-size:1.06rem;color:var(--deep)}
+  .brand .bname span{font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  nav.main{display:flex;gap:30px;font-weight:600;font-size:.95rem;color:var(--deep)}
+  nav.main a:hover{color:var(--teal-dark)}
+  .header-cta{padding:12px 22px;font-size:.92rem}
+  @media(max-width:900px){nav.main{display:none}}
+  @media(max-width:520px){.header-cta{display:none}}
+  .hero{background:linear-gradient(180deg,var(--ice) 0%,var(--paper) 100%);padding:84px 0 92px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-160px;top:-160px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(15,163,177,.16),transparent 65%)}
+  .hero-in{max-width:780px;position:relative;z-index:1}
+  .hero h1{font-size:3.15rem;line-height:1.12;color:var(--deep);font-weight:700;margin:20px 0 18px}
+  .hero h1 em{font-style:italic;color:var(--teal-dark)}
+  .hero .sub{font-size:1.28rem;font-weight:800;color:var(--steel);line-height:1.45;margin-bottom:14px}
+  .hero .lead{color:var(--muted);font-size:1.08rem;max-width:620px;margin-bottom:32px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .microcopy{font-size:.86rem;color:var(--muted);margin-top:14px}
+  .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:.86rem;font-weight:700;color:var(--deep)}
+  .pill svg{width:16px;height:16px;stroke:var(--teal-dark);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  @media(max-width:640px){.hero h1{font-size:2.25rem}.hero .sub{font-size:1.12rem}}
+  .dor{background:var(--deep);color:var(--ice)}
+  .dor .eyebrow{color:#7FD1DB}
+  .dor .sec-head h2{color:#fff}
+  .dor .sec-head p{color:#B9CFDC}
+  .dor-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media(max-width:760px){.dor-grid{grid-template-columns:1fr}}
+  .dor-card{background:var(--deep-2);border:1px solid rgba(234,242,247,.12);border-radius:var(--radius);padding:28px}
+  .dor-card h3{font-size:1.18rem;color:#fff;margin-bottom:8px;font-weight:600}
+  .dor-card p{color:#B9CFDC;font-size:.98rem}
+  .dor-close{margin-top:34px;font-size:1.12rem;color:#fff;max-width:720px}
+  .dor-close strong{color:#7FD1DB}
+  .srv-list{border-top:1px solid var(--line)}
+  .srv{display:grid;grid-template-columns:74px 1fr auto;gap:22px;align-items:center;padding:30px 6px;border-bottom:1px solid var(--line);transition:.2s}
+  .srv:hover{background:#fff}
+  .srv .num{font-family:'Bitter',serif;font-size:1.7rem;font-weight:600;color:var(--teal);opacity:.85}
+  .srv .srv-txt h3{font-size:1.32rem;color:var(--deep);font-weight:600;margin-bottom:4px}
+  .srv .srv-txt p{color:var(--muted);font-size:.99rem;max-width:640px}
+  .srv .srv-ico{width:54px;height:54px;border-radius:16px;background:var(--ice);display:flex;align-items:center;justify-content:center}
+  .srv .srv-ico svg{width:28px;height:28px;stroke:var(--steel);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+  @media(max-width:640px){.srv{grid-template-columns:48px 1fr}.srv .srv-ico{display:none}.srv .num{font-size:1.3rem}}
+  .sobre{background:var(--ice)}
+  .sobre-grid{display:grid;grid-template-columns:400px 1fr;gap:64px;align-items:center}
+  @media(max-width:900px){.sobre-grid{grid-template-columns:1fr;gap:44px}}
+  .photo-box{position:relative;max-width:400px}
+  .photo-arch{border-radius:999px 999px 26px 26px;overflow:hidden;border:6px solid #fff;box-shadow:var(--shadow)}
+  .photo-arch img{width:100%;height:auto}
+  .float-card{position:absolute;background:#fff;border-radius:16px;box-shadow:0 16px 32px rgba(13,43,62,.18);padding:13px 18px;display:flex;align-items:center;gap:11px}
+  .float-card svg{width:22px;height:22px;stroke:var(--teal-dark);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .float-card strong{display:block;font-size:.92rem;color:var(--deep);line-height:1.25}
+  .float-card span{font-size:.78rem;color:var(--muted);font-weight:600}
+  .fc-1{left:-26px;bottom:64px}
+  .fc-2{right:-20px;top:52px}
+  @media(max-width:520px){.fc-1{left:6px}.fc-2{right:6px}}
+  .sobre-txt h2{font-size:2.3rem;line-height:1.18;color:var(--deep);margin:14px 0 16px;font-weight:700}
+  .sobre-txt h2 em{font-style:italic;color:var(--teal-dark)}
+  .sobre-txt p{color:var(--muted);margin-bottom:16px;font-size:1.04rem}
+  .sobre-txt p strong{color:var(--deep)}
+  .sobre-sign{margin-top:24px;display:flex;align-items:center;gap:14px}
+  .sobre-sign .sig-name{font-family:'Bitter',serif;font-size:1.25rem;color:var(--deep);font-weight:700}
+  .sobre-sign .sig-role{font-size:.85rem;color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+  .dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  @media(max-width:1000px){.dif-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.dif-grid{grid-template-columns:1fr}}
+  .dif{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px}
+  .dif .d-ico{width:50px;height:50px;border-radius:14px;background:var(--ice);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .dif .d-ico svg{width:26px;height:26px;stroke:var(--steel);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+  .dif h3{font-size:1.12rem;color:var(--deep);margin-bottom:8px;font-weight:600}
+  .dif p{color:var(--muted);font-size:.95rem}
+  .cta-final{background:linear-gradient(135deg,var(--deep) 0%,var(--steel) 100%);border-radius:28px;padding:60px 48px;text-align:center;color:#fff;position:relative;overflow:hidden}
+  .cta-final h2{font-size:2.2rem;line-height:1.2;margin-bottom:14px;font-weight:700}
+  .cta-final h2 em{font-style:italic;color:#7FD1DB}
+  .cta-final p{color:#C7DAE6;max-width:560px;margin:0 auto 30px}
+  @media(max-width:640px){.cta-final{padding:44px 26px}.cta-final h2{font-size:1.7rem}}
+  .contato{background:var(--ice)}
+  .contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  @media(max-width:900px){.contato-grid{grid-template-columns:1fr}}
+  .info-item{display:flex;gap:15px;margin-bottom:26px}
+  .info-item .i-ico{width:46px;height:46px;flex:none;border-radius:13px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(13,43,62,.08)}
+  .info-item .i-ico svg{width:23px;height:23px;stroke:var(--steel);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .info-item strong{display:block;color:var(--deep);font-size:1rem;margin-bottom:2px}
+  .info-item p,.info-item a{color:var(--muted);font-size:.98rem}
+  .info-item a:hover{color:var(--teal-dark)}
+  form{background:#fff;border-radius:24px;padding:36px;box-shadow:var(--shadow)}
+  form h3{font-size:1.35rem;color:var(--deep);margin-bottom:6px;font-weight:700}
+  form .f-sub{color:var(--muted);font-size:.95rem;margin-bottom:24px}
+  label{display:block;font-weight:700;font-size:.88rem;color:var(--deep);margin-bottom:7px}
+  input,select,textarea{width:100%;font-family:'Manrope',sans-serif;font-size:1rem;color:var(--ink);border:1.5px solid var(--line);border-radius:12px;padding:13px 15px;margin-bottom:18px;background:var(--paper);outline:none;transition:.2s}
+  input:focus,select:focus,textarea:focus{border-color:var(--teal)}
+  textarea{resize:vertical;min-height:96px}
+  form .btn{width:100%;justify-content:center;border:none;cursor:pointer;font-family:'Manrope',sans-serif}
+  footer{background:var(--deep-2);color:#B9CFDC;padding:54px 0 34px}
+  .foot-grid{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap;margin-bottom:36px}
+  .foot-grid .f-brand strong{display:block;font-family:'Bitter',serif;color:#fff;font-size:1.2rem;margin-bottom:6px}
+  .foot-grid p{font-size:.92rem;max-width:340px}
+  .foot-grid h4{color:#fff;font-size:.95rem;margin-bottom:12px;font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:.04em}
+  .foot-grid ul{list-style:none}
+  .foot-grid li{margin-bottom:8px;font-size:.94rem}
+  .foot-grid a:hover{color:#7FD1DB}
+  .foot-bottom{border-top:1px solid rgba(234,242,247,.14);padding-top:22px;font-size:.85rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 28px rgba(37,211,102,.4);transition:.25s}
+  .wa-float:hover{transform:scale(1.07)}
+  .wa-float svg{width:31px;height:31px;fill:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio">
+      <span class="mono">RF</span>
+      <span class="bname"><strong>Odontologia Franco</strong><span>Dr. Rafael Franco</span></span>
+    </a>
+    <nav class="main">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn header-cta" href="https://wa.me/5519991553744?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Odontologia%20Franco." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Agendar avaliação
+    </a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap hero-in">
+    <span class="eyebrow">Odontologia Franco · Descalvado/SP</span>
+    <h1>Volte a sorrir, mastigar e viver com <em>confiança</em></h1>
+    <p class="sub">Implantes, próteses e estética do sorriso com atendimento particular em Descalvado.</p>
+    <p class="lead">Na Odontologia Franco, o Dr. Rafael Franco avalia o seu caso com calma, explica cada etapa do tratamento e monta um plano feito para a sua realidade. Sem pressa, sem promessas milagrosas e sem surpresas.</p>
+    <div class="hero-actions">
+      <a class="btn" href="https://wa.me/5519991553744?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Odontologia%20Franco." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Agendar uma avaliação
+      </a>
+      <a class="btn ghost" href="#servicos">Conhecer os serviços</a>
+    </div>
+    <p class="microcopy">Resposta direto no seu WhatsApp. A avaliação é o primeiro passo, sem compromisso.</p>
+    <div class="pills">
+      <span class="pill"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Implantodontista</span>
+      <span class="pill"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Atendimento particular</span>
+      <span class="pill"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> CRO-SP 120.072</span>
+      <span class="pill"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Descalvado/SP</span>
+    </div>
+  </div>
+</section>
+
+<section class="dor">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">A gente entende</span>
+      <h2>Quando falta um dente, falta mais do que um <em>sorriso</em></h2>
+      <p>Quem convive com a falta de dentes ou com uma prótese que incomoda sabe que o problema aparece em vários momentos do dia.</p>
+    </div>
+    <div class="dor-grid">
+      <div class="dor-card">
+        <h3>Comer virou um cuidado constante</h3>
+        <p>Evitar alimentos mais firmes, mastigar só de um lado e sentir insegurança na hora de comer fora de casa.</p>
+      </div>
+      <div class="dor-card">
+        <h3>O sorriso fica escondido</h3>
+        <p>Segurar o riso, tampar a boca ao falar e fugir de fotos são sinais de que algo precisa mudar.</p>
+      </div>
+      <div class="dor-card">
+        <h3>A prótese não dá segurança</h3>
+        <p>Prótese solta, que machuca ou que precisa de adesivo o tempo todo tira a tranquilidade de qualquer conversa.</p>
+      </div>
+      <div class="dor-card">
+        <h3>O medo adia o tratamento</h3>
+        <p>Receio de dor, de custos sem explicação e de não entender o que será feito faz muita gente adiar por anos.</p>
+      </div>
+    </div>
+    <p class="dor-close">Na Odontologia Franco, o tratamento começa por uma <strong>avaliação completa e uma conversa franca</strong> sobre o que pode ser feito no seu caso, no seu ritmo.</p>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Serviços</span>
+      <h2>Cuidado completo para o seu <em>sorriso</em></h2>
+      <p>Da reposição de dentes perdidos à manutenção da saúde bucal, você resolve tudo em um só lugar.</p>
+    </div>
+    <div class="srv-list">
+      <div class="srv">
+        <span class="num">01</span>
+        <div class="srv-txt">
+          <h3>Implantes dentários</h3>
+          <p>Reposição de dentes perdidos com raízes artificiais de titânio, para recuperar função, estabilidade e um sorriso com aparência natural.</p>
+        </div>
+        <span class="srv-ico"><svg viewBox="0 0 24 24"><path d="M8 3h8l-.8 4H8.8L8 3z"/><path d="M8.8 7h6.4l-.7 3.5H9.5L8.8 7z"/><path d="M9.5 10.5h5L13.6 15h-3.2l-.9-4.5z"/><path d="M10.4 15h3.2l-.9 6h-1.4l-.9-6z"/></svg></span>
+      </div>
+      <div class="srv">
+        <span class="num">02</span>
+        <div class="srv-txt">
+          <h3>Próteses dentárias</h3>
+          <p>Próteses fixas e removíveis planejadas para devolver conforto ao mastigar e ao falar, com ajuste cuidadoso à sua boca.</p>
+        </div>
+        <span class="srv-ico"><svg viewBox="0 0 24 24"><path d="M4 10c0-3 3.6-5 8-5s8 2 8 5c0 1.2-.4 2-.4 3.2 0 2.3-1.2 3.3-2.4 3.3-1.4 0-1.7-1.2-2.7-1.2s-1.3 1.2-2.5 1.2-1.3-1.2-2.5-1.2-1.3 1.2-2.7 1.2c-1.2 0-2.4-1-2.4-3.3C4.4 12 4 11.2 4 10z"/></svg></span>
+      </div>
+      <div class="srv">
+        <span class="num">03</span>
+        <div class="srv-txt">
+          <h3>Estética do sorriso</h3>
+          <p>Tratamentos que harmonizam cor, forma e alinhamento dos dentes para um sorriso bonito e com resultado natural.</p>
+        </div>
+        <span class="srv-ico"><svg viewBox="0 0 24 24"><path d="M4 14c2.5 3 5.2 4.5 8 4.5S17.5 17 20 14"/><path d="M12 3l.9 2.1L15 6l-2.1.9L12 9l-.9-2.1L9 6l2.1-.9L12 3z"/><path d="M19 3l.5 1.2L20.7 4.7 19.5 5.2 19 6.4 18.5 5.2 17.3 4.7l1.2-.5L19 3z"/></svg></span>
+      </div>
+      <div class="srv">
+        <span class="num">04</span>
+        <div class="srv-txt">
+          <h3>Tratamento de canal</h3>
+          <p>Endodontia para tratar a dor e preservar o dente natural sempre que possível, com técnica cuidadosa e anestesia bem conduzida.</p>
+        </div>
+        <span class="srv-ico"><svg viewBox="0 0 24 24"><path d="M12 5.2C10.9 4 9.4 3.4 7.8 3.4 5.3 3.4 3.8 5.2 3.8 7.7c0 1.6.6 2.6 1 3.9.4 1.4.6 3.3.9 5 .2 1.4.6 3.2 1.9 3.2 1.6 0 1.5-2.9 3.4-2.9s1.8 2.9 3.4 2.9c1.3 0 1.7-1.8 1.9-3.2.3-1.7.5-3.6.9-5 .4-1.3 1-2.3 1-3.9 0-2.5-1.5-4.3-4-4.3-1.6 0-3.1.6-4.2 1.8z"/><path d="M12 8v5"/><path d="M12 13l-1.4 4"/><path d="M12 13l1.4 4"/></svg></span>
+      </div>
+      <div class="srv">
+        <span class="num">05</span>
+        <div class="srv-txt">
+          <h3>Clínica geral</h3>
+          <p>Limpeza, restaurações, prevenção e acompanhamento contínuo para manter dentes e gengivas saudáveis em todas as idades.</p>
+        </div>
+        <span class="srv-ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="photo-box">
+      <div class="photo-arch"><img src="foto-rafael.svg" alt="Dr. Rafael Franco, implantodontista da Odontologia Franco em Descalvado/SP"></div>
+      <div class="float-card fc-1">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.5L7.5 21l4.5-2.4L16.5 21l-1.3-7.5"/></svg>
+        <div><strong>CRO-SP 120.072</strong><span>Registro profissional</span></div>
+      </div>
+      <div class="float-card fc-2">
+        <svg viewBox="0 0 24 24"><path d="M8 3h8l-.8 4H8.8L8 3z"/><path d="M8.8 7h6.4l-.7 3.5H9.5L8.8 7z"/><path d="M9.5 10.5h5L13.6 15h-3.2l-.9-4.5z"/><path d="M10.4 15h3.2l-.9 6h-1.4l-.9-6z"/></svg>
+        <div><strong>Implantodontista</strong><span>Odontologia Franco</span></div>
+      </div>
+    </div>
+    <div class="sobre-txt">
+      <span class="eyebrow">Sobre</span>
+      <h2>Quem cuida do seu sorriso é o <em>Dr. Rafael Franco</em></h2>
+      <p>Cirurgião-dentista e <strong>implantodontista</strong>, o Dr. Rafael Franco está à frente da <strong>Odontologia Franco</strong>, em Descalvado/SP, onde atende cada paciente pessoalmente, da primeira avaliação ao fim do tratamento.</p>
+      <p>A proposta da clínica é simples: atendimento particular, com tempo para ouvir, examinar com calma e explicar todas as opções antes de qualquer decisão. Você sabe exatamente o que será feito, em quanto tempo e por quê.</p>
+      <p>Implantes, próteses, estética do sorriso, canal e clínica geral em um só endereço, para você cuidar da saúde bucal sem precisar peregrinar por vários consultórios.</p>
+      <div class="sobre-sign">
+        <div>
+          <div class="sig-name">Dr. Rafael Franco</div>
+          <div class="sig-role">Implantodontista · CRO-SP 120.072</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="diferenciais">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Diferenciais</span>
+      <h2>Por que tratar na <em>Odontologia Franco</em></h2>
+      <p>Um atendimento pensado para você se sentir seguro em cada etapa.</p>
+    </div>
+    <div class="dif-grid">
+      <div class="dif">
+        <span class="d-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.2-3.4 4-5 7.5-5s6.3 1.6 7.5 5"/></svg></span>
+        <h3>Atendimento particular</h3>
+        <p>Sem a correria dos convênios: seu horário é seu, com tempo dedicado a entender o seu caso.</p>
+      </div>
+      <div class="dif">
+        <span class="d-ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg></span>
+        <h3>Avaliação antes de tudo</h3>
+        <p>Nenhum tratamento começa sem exame completo e explicação clara das opções, prazos e valores.</p>
+      </div>
+      <div class="dif">
+        <span class="d-ico"><svg viewBox="0 0 24 24"><path d="M4 21V8.5L12 4l8 4.5V21"/><path d="M9.5 21v-5h5v5"/></svg></span>
+        <h3>Tudo em um só lugar</h3>
+        <p>Implantes, próteses, estética, canal e clínica geral no mesmo endereço, em Descalvado.</p>
+      </div>
+      <div class="dif">
+        <span class="d-ico"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 10-4.4 7.6L21 20.5l-.7-4.2c.5-1.3.7-2.7.7-4.3z"/><path d="M8.5 10.5c.5 2.5 3.5 5.5 6 6l1.5-1.5 3 1.5c-.5 1.5-1.7 2-3 1.7C12 18.4 5.6 12 5.3 8c-.3-1.3.2-2.5 1.7-3L8.5 8 7 9.5z" transform="scale(.92) translate(1 1)"/></svg></span>
+        <h3>Agendamento pelo WhatsApp</h3>
+        <p>Você marca sua avaliação direto pelo WhatsApp, sem telefonemas demorados nem formulários complicados.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-final">
+      <h2>O primeiro passo é uma <em>avaliação</em></h2>
+      <p>Converse com a Odontologia Franco, tire suas dúvidas e descubra o que pode ser feito pelo seu sorriso.</p>
+      <a class="btn" href="https://wa.me/5519991553744?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Odontologia%20Franco." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chamar no WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Contato</span>
+      <h2>Agende sua <em>avaliação</em></h2>
+      <p>Preencha o formulário ou chame direto no WhatsApp. A mensagem chega pronta para a clínica.</p>
+    </div>
+    <div class="contato-grid">
+      <div>
+        <div class="info-item">
+          <span class="i-ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
+          <div>
+            <strong>Endereço</strong>
+            <p>Rua Presidente Kennedy, 134, Vila Franco<br>Descalvado/SP</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="i-ico"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span>
+          <div>
+            <strong>WhatsApp</strong>
+            <p><a href="https://wa.me/5519991553744" target="_blank" rel="noopener">(19) 99155-3744</a></p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="i-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor"/></svg></span>
+          <div>
+            <strong>Instagram</strong>
+            <p><a href="https://www.instagram.com/rafaelfranco.dr" target="_blank" rel="noopener">@rafaelfranco.dr</a></p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="i-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.5L7.5 21l4.5-2.4L16.5 21l-1.3-7.5"/></svg></span>
+          <div>
+            <strong>Responsável técnico</strong>
+            <p>Dr. Rafael Franco · CRO-SP 120.072</p>
+          </div>
+        </div>
+      </div>
+      <form id="form-contato">
+        <h3>Peça sua avaliação</h3>
+        <p class="f-sub">Ao enviar, a conversa abre no WhatsApp da clínica com a mensagem pronta.</p>
+        <label for="f-nome">Seu nome</label>
+        <input type="text" id="f-nome" placeholder="Como podemos te chamar?" required>
+        <label for="f-servico">O que você procura?</label>
+        <select id="f-servico">
+          <option>Implantes dentários</option>
+          <option>Próteses dentárias</option>
+          <option>Estética do sorriso</option>
+          <option>Tratamento de canal</option>
+          <option>Clínica geral</option>
+          <option>Outro assunto</option>
+        </select>
+        <label for="f-msg">Sua mensagem</label>
+        <textarea id="f-msg" placeholder="Conte um pouco do seu caso ou da sua dúvida"></textarea>
+        <button type="submit" class="btn">
+          <svg viewBox="0 0 24 24" style="width:21px;height:21px;fill:#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Enviar pelo WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="f-brand">
+        <strong>Odontologia Franco</strong>
+        <p>Implantes, próteses, estética do sorriso, canal e clínica geral em Descalvado/SP, com atendimento particular.</p>
+      </div>
+      <div>
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Implantes dentários</a></li>
+          <li><a href="#servicos">Próteses dentárias</a></li>
+          <li><a href="#servicos">Estética do sorriso</a></li>
+          <li><a href="#servicos">Tratamento de canal</a></li>
+          <li><a href="#servicos">Clínica geral</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li>Rua Presidente Kennedy, 134, Vila Franco</li>
+          <li>Descalvado/SP</li>
+          <li><a href="https://wa.me/5519991553744" target="_blank" rel="noopener">(19) 99155-3744</a></li>
+          <li><a href="https://www.instagram.com/rafaelfranco.dr" target="_blank" rel="noopener">@rafaelfranco.dr</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Dr. Rafael Franco · CRO-SP 120.072</span>
+      <span>Odontologia Franco · Descalvado/SP</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5519991553744?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Odontologia%20Franco." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+document.getElementById('form-contato').addEventListener('submit', function(e){
+  e.preventDefault();
+  var nome = document.getElementById('f-nome').value.trim();
+  var servico = document.getElementById('f-servico').value;
+  var msg = document.getElementById('f-msg').value.trim();
+  var texto = 'Olá! Meu nome é ' + nome + '. Tenho interesse em: ' + servico + '.';
+  if (msg) texto += ' ' + msg;
+  window.open('https://wa.me/5519991553744?text=' + encodeURIComponent(texto), '_blank');
+});
+</script>
+</body>
+</html>
